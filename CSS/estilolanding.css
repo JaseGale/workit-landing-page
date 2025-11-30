@@ -1,0 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Manrope:wght@200..800&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+main {
+    background-color: #24053E;
+    height: 932px;
+    background: linear-gradient(15deg, #24053E, #24053E);
+    border-radius: 0 0 50% 50%/ 0 0 10% 10%;
+    transform: scaleX(1);
+    text-align: center;
+}  
+
+main nav {
+    height: 91px;
+    padding-top: 56px;
+    display: flex;
+    justify-content: center;
+}
+
+main nav div{
+    width: 1120px;
+    height: 35px;
+    display: flex;
+    justify-content: space-between;
+
+}
+main nav div a{
+    padding-bottom: 0;
+    text-decoration: none;
+    font-family: "Manrope";
+    font-size: 18px;
+
+}
+
+#apply {
+    border-bottom: solid 3px #44FFA1;
+    color: #fff;
+}
+
+section{
+    padding-top: 56px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/*
+section div {
+    padding: 34px ;
+    height: 256px;
+    text-align: center;
+    margin: auto 300px;
+    display: flex;
+    flex-direction: column;
+}*/
+
+section div {
+    text-align: center;
+}
+
+section div p{
+    font-family: "Fraunces";
+    font-size: 80px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 40px;
+}
+
+section div p span {
+    border-bottom: solid 3px #44FFA1;
+}
+
+section div a{
+    padding: 12px 32px;
+    background-color: #44FFA1;
+    font-family: "Manrope";
+    font-weight: 700;
+    font-size: 18px;
+    color: #24053E;
+    text-decoration: none;
+}
+
+#izq {
+    float: left;
+    width: 270px;
+    overflow: hidden;
+
+}
+#imgizquierda{
+    float: left;
+    width: 270px;
+    overflow: hidden;
+
+}
+
+#imgderecha{
+    float: right;
+    margin-top: 300px;
+
+}
+
+#cell img{
+    position: relative;
+    width: 767px;
+    height: 441px;
+}
+
+#value{
+    margin-top:  200px;
+    height: 610px;    
+    background: linear-gradient(15deg, #FCF8FF, #FCF8FF);
+    border-radius: 0 0 50% 50%/ 0 0 10% 10%;
+    transform: scaleX(1);
+    background-color: #FCF8FF;
+}
+    #value section{
+        height: 538px;
+        display: flex;
+        padding: 88px 80px 144px;
+    }
+
+    #value section article{
+        height: 306px;
+        margin: 16px;
+        text-align: center;
+    }
+
+    #value section article span{
+        padding: 15px 24px;
+        font-family: "Fraunces";
+        font-weight: 600;
+        font-size: 24px;
+        border: solid 1px #24053E;
+        border-radius: 50%;
+        color: #24053E;
+    }
+
+    #value section article h2{
+        font-family: "Fraunces";
+        font-weight: 500;
+        font-size: 32px;
+        color: #24053E;
+        margin: 56px auto 28px ;
+    }
+
+    #value section article p {
+        font-family: "Manrope";
+        font-weight: 400;
+        font-size: 18px;
+        color: #24053E;
+}
+
+#cta {
+    height: 691px;;
+}
+
+    #cta section{
+        width: 1120px;
+        height: 579px;
+        margin: 112px 160px 0px;
+    }
+
+    #founder {
+        width: 477px;
+        height: 579px;
+    }
+
+    #founder img {
+        width: 477px;
+    position: absolute;
+    }
+
+    #cta section article{
+        width: 730px;
+        height: 579px;
+    }
+
+    #cta section article div{
+        position: relative;
+        width: 730px;
+        height: 411px;
+        background-color: #24053E;
+        margin-top: 168px;
+        padding: 64px;
+        display: flex;
+        flex-direction: column;
+        justify-content: left;
+        overflow: hidden;
+    }
+
+    #cta section article div h3{
+        font-family: "Fraunces";
+        font-weight: 600;
+        font-size: 56px;
+        color: #fff;
+        margin-bottom: 32px;
+    }
+
+    #cta section article div p {
+        font-family: "Manrope";
+        font-weight: 400;
+        font-size: 18px;
+        margin-bottom: 32px;
+    }
+
+    #cta section article div img{
+        width: 173px;
+        height: 137px;
+        margin-top: 0px;
+}
+
+
+footer{
+    display: flex;
+    height: 324.61px;
+    margin: 112px 0px 0px 0px;
+    padding: 112px auto;
+    justify-content: center;
+
+}
+
+    footer div{
+        width: 116px;
+    }
+
+    #workit{
+        display: flex;
+        justify-content: center;
+    }
+
+    #redes{
+        display: flex;
+        justify-content: space-between;
+        margin-top: 56px;
+    }
